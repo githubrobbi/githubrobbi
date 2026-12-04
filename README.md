@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/skyllc-ai/UltraFastFileSearch"><img alt="UFFS (Rust)" src="https://img.shields.io/badge/UFFS-Rust-blue?style=flat"></a>
-  <a href="https://github.com/githubrobbi/md2html"><img alt="md2html (Rust)" src="https://img.shields.io/badge/md2html-Rust-blue?style=flat"></a>
   <a href="https://docenta.ai"><img alt="docenta.ai" src="https://img.shields.io/badge/docenta.ai-visit-blue?style=flat"></a>
+  <a href="https://github.com/skyllc-ai/UltraFastFileSearch"><img alt="UFFS (Rust)" src="https://img.shields.io/badge/UFFS-Rust-blue?style=flat"></a>
   <a href="https://uffs.io"><img alt="uffs.io" src="https://img.shields.io/badge/uffs.io-visit-blue?style=flat"></a>
+  <a href="https://github.com/githubrobbi/md2html"><img alt="md2html (Rust)" src="https://img.shields.io/badge/md2html-Rust-blue?style=flat"></a>
   <a href="mailto:robert.nio@nios.net"><img alt="Email" src="https://img.shields.io/badge/Email-contact-lightgrey?style=flat"></a>
   <a href="https://www.linkedin.com/in/robert-nio-46029a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-lightgrey?style=flat"></a>
 </p>
@@ -24,25 +24,25 @@ Numbers without a method are just marketing, so every performance claim I make l
 
 ### Projects
 
+- **docenta** (Rust, private code)  
+  An agent-first retrieval engine, about 77 crates. It indexes local files, mail, chats and git history and serves them to AI agents over MCP, with lexical, semantic and entity-graph retrieval.  
+  Site → https://docenta.ai
+
 - **UFFS, Ultra Fast File Search** (Rust, open source, MPL-2.0)  
   NTFS search engine for Windows. It reads the Master File Table directly and answers from a resident daemon. Across all 30 measured head-to-head cells it is faster than Everything at the median, about 2.8 times on the median query; the methodology, the raw logs and the workloads where it regressed are all published.  
   Repo → https://github.com/skyllc-ai/UltraFastFileSearch · Site → https://uffs.io · Benchmark write-up → https://uffs.io/blog/benchmarking-against-everything/
 
-- **docenta** (private; docenta.ai)  
-  A retrieval engine that indexes local files, mail, chats and git history and serves them to AI agents over MCP.  
-  Site → https://docenta.ai
+- **TTAPI** (Rust, private code, public overview)  
+  A multi-crate Rust workspace for options analytics and market data, built for my own trading firm. A multithreaded Rust and Polars engine over about 1.3 million option contracts replaced a two-hour Python workflow with a sub-second one.  
+  Overview → https://githubrobbi.github.io/rust-systems-portfolio/ttapi-one-pager.html
 
-- **md2html** (Rust, open source, Apache-2.0)  
+- **md2html** (Rust, open source, MIT or Apache-2.0)  
   Markdown-to-HTML renderer with no dependencies beyond the Rust standard library and unsafe code forbidden. It passes all 652 CommonMark specification examples and ships through Homebrew.  
   Repo → https://github.com/githubrobbi/md2html
 
 - **rust-forge-template** (open source)  
   The quality gates above as a reusable project template: deny-level Clippy, cargo-deny and cargo-vet, CodeQL, commit linting, automated releases and a nightly canary.  
   Repo → https://github.com/skyllc-ai/rust-forge-template
-
-- **TTAPI** (private code, public-safe materials)  
-  A multi-crate Rust workspace for options analytics and market data.  
-  One-pager → https://githubrobbi.github.io/rust-systems-portfolio/ttapi-one-pager.html
 
 ### Experience
 
