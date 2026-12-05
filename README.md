@@ -20,20 +20,20 @@ I build systems software in Rust where correctness and measured performance matt
 
 I work agent-first. I set the design, the API boundaries and the quality bar, and AI coding agents do most of the typing. Every change passes the same gates: Clippy pedantic, nursery and cargo lints at deny, no unwrap in production code, property tests, fuzzing, and supply-chain checks with cargo-deny and cargo-vet. The gates live in a reusable template, so every new project starts with them on day one.
 
-Numbers without a method are just marketing, so every performance claim I make links to how it was measured.
+Numbers without a method are just marketing, so for my open-source work every performance claim links to how it was measured.
 
 ### Projects
 
 - **docenta** (Rust, private code)  
-  An agent-first retrieval engine, about 77 crates. It indexes local files, mail, chats and git history and serves them to AI agents over MCP, with lexical, semantic and entity-graph retrieval.  
+  An agent-first retrieval engine, 76 crates. It indexes local files, mail, chats and git history and serves them to AI agents over MCP, with lexical, semantic and entity-graph retrieval.  
   Site → https://docenta.ai
 
 - **UFFS, Ultra Fast File Search** (Rust, open source, MPL-2.0)  
-  NTFS search engine for Windows. It reads the Master File Table directly and answers from a resident daemon. Across all 30 measured head-to-head cells it is faster than Everything at the median, about 2.8 times on the median query; the methodology, the raw logs and the workloads where it regressed are all published.  
+  NTFS search engine for Windows. It reads the Master File Table directly and answers from a resident daemon. Across all 30 measured head-to-head cells it is faster than Everything at the median, about 2.8 times on the median query; the methodology, the raw logs and the workloads where it regressed against its own earlier version are all published.  
   Repo → https://github.com/skyllc-ai/UltraFastFileSearch · Site → https://uffs.io · Benchmark write-up → https://uffs.io/blog/benchmarking-against-everything/
 
 - **TTAPI** (Rust, private code, public overview)  
-  A multi-crate Rust workspace for options analytics and market data, built for my own trading firm. A multithreaded Rust and Polars engine over about 1.3 million option contracts replaced a two-hour Python workflow with a sub-second one.  
+  A multi-crate Rust workspace for options analytics and market data, built for my own trading firm. Its multithreaded analytics engine began in 2022 as my rewrite of a two-hour Python and pandas run over more than a million option prices: with a better algorithm and Polars it fell to about five minutes, then to under a second.  
   Overview → https://githubrobbi.github.io/rust-systems-portfolio/ttapi-one-pager.html
 
 - **md2html** (Rust, open source, MIT or Apache-2.0)  
